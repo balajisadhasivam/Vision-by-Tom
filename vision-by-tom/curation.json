@@ -1,0 +1,83 @@
+{
+  "hero": {
+    "file": "IMG_5694.JPG",
+    "alt": "A motorcyclist splashes through a stretch of water against dense green foliage",
+    "projectId": "behance-himalayan-450"
+  },
+  "about": {
+    "file": "IMG_4177.JPG",
+    "alt": "Side profile of a helmeted rider beneath sunlit trees"
+  },
+  "projects": [
+    {
+      "title": "On the Road",
+      "category": "Motorcycles",
+      "photos": [
+        { "file": "IMG_4034.JPG", "alt": "A motorcyclist leans into a bend on a sunlit forest road" },
+        { "file": "IMG_4080.JPG", "alt": "A rider rounds a bend with the trees blurred behind them" },
+        { "file": "IMG_4036.JPG", "alt": "A headlight leads a motorcycle along a shaded curve" },
+        { "file": "IMG_3644.JPG", "alt": "A motorcycle approaches down a narrow street lined with storefronts" },
+        { "file": "IMG_4082.JPG", "alt": "A rider passes cars on a wooded hillside road" },
+        { "file": "IMG_4083.JPG", "alt": "Close view of a motorcyclist riding in low evening light" },
+        { "file": "IMG_5187.JPG", "alt": "A motorcycle follows the center line beneath an arch of sunlit trees" }
+      ]
+    },
+    {
+      "title": "Last Light",
+      "category": "Motorcycles",
+      "photos": [
+        { "file": "IMG_3223.JPG", "alt": "Low sun flares around a rider standing beside a motorcycle in a field" },
+        { "file": "IMG_3219.JPG", "alt": "A pale motorcycle tank and the edge of a rider’s silhouette at dusk" },
+        { "file": "IMG_3356.JPG", "alt": "A rider approaches head-on through tall grass with the headlight lit" },
+        { "file": "IMG_3222.JPG", "alt": "A rider seen from behind beside a parked motorcycle under an open sky" },
+        { "file": "IMG_3214.JPG", "alt": "A distant motorcyclist on a narrow track through scrubland" },
+        { "file": "IMG_3449.JPG", "alt": "A motorcycle advances between low bushes in soft evening light" }
+      ]
+    },
+    {
+      "title": "Through the Water",
+      "category": "Motorcycles",
+      "cover": "IMG_4160.JPG",
+      "photos": [
+        { "file": "IMG_4032.JPG", "alt": "Side view of a rider and white motorcycle throwing up spray on a forest track" },
+        { "file": "IMG_4160.JPG", "alt": "A headlight shines through spray as a motorcycle rides toward the camera" },
+        { "file": "IMG_4153.JPG", "alt": "Close view of boots and a motorcycle wheel seen through leaves and water spray" },
+        { "file": "IMG_4081.JPG", "alt": "A rider faces the camera on a dark, wet forest track" },
+        { "file": "IMG_4154.JPG", "alt": "A motorcycle crosses shallow water with sunlight filtering through the trees" },
+        { "file": "IMG_4156.JPG", "alt": "A rider steers through a puddle on a winding woodland road" },
+        { "file": "IMG_4167.JPG", "alt": "Low rear view of a motorcycle tire kicking up water" },
+        { "file": "IMG_4151.JPG", "alt": "A white motorcycle and rider framed close against the green undergrowth" },
+        { "file": "IMG_4163.JPG", "alt": "A motorcycle parked beside a quiet lane under tall trees" }
+      ]
+    },
+    {
+      "title": "Cars in the City",
+      "category": "Cars",
+      "photos": [
+        { "file": "IMG_9499.JPG", "alt": "A red sports car passes a bright storefront at night with motion blur across the street" },
+        { "file": "IMG_3171.JPG", "alt": "A Mercedes-Benz hood ornament silhouetted against a showroom window" },
+        { "file": "IMG_9500.JPG", "alt": "A white coupe parked beside a building at twilight" }
+      ]
+    },
+    {
+      "title": "Metal & Light",
+      "category": "Motorcycles",
+      "photos": [
+        { "file": "IMG_3174.JPG", "alt": "A red and black motorcycle parked before a dark metal wall" },
+        { "file": "IMG_0783.JPG", "alt": "A red motorcycle and its front wheel lit from the side in a dark garage" },
+        { "file": "IMG_3172.JPG", "alt": "Close-up of a black Triumph engine and curved exhaust pipe" },
+        { "file": "IMG_1162.JPG", "alt": "A round motorcycle headlamp framed by warm, out-of-focus leaves" },
+        { "file": "IMG_3173.JPG", "alt": "Motorcycle bags and accessories displayed on a showroom wall" }
+      ]
+    },
+    {
+      "title": "After Dark",
+      "category": "Creative Photography",
+      "photos": [
+        { "file": "IMG_6789.JPG", "alt": "A helmeted rider lit in red and blue against a dark background" },
+        { "file": "IMG_9310.JPG", "alt": "A car’s headlights shine through blue haze on a dark street" },
+        { "file": "IMG_9313.JPG", "alt": "A dark car rests under a tree canopy at blue hour" }
+      ]
+    }
+  ]
+}

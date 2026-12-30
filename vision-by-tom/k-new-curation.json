@@ -1,0 +1,113 @@
+{
+  "projects": [
+    {
+      "title": "Cars in Motion",
+      "category": "Cars",
+      "photos": [
+        { "file": "IMG_1246.JPG", "alt": "A red crossover approaches head-on along a tree-lined road" },
+        { "file": "IMG_1239.JPG", "alt": "A red crossover moving through dappled light under green branches" },
+        { "file": "IMG_1261.JPG", "alt": "Three-quarter view of a red crossover on a shaded curve" },
+        { "file": "IMG_1853.JPG", "alt": "A red car on the road seen past the side of a white vehicle" },
+        { "file": "IMG_2712.JPG", "alt": "A dark car sends up dust on a road lined with palms" },
+        { "file": "IMG_4848.JPG", "alt": "A burgundy off-road vehicle in profile against an open sky" }
+      ]
+    },
+    {
+      "title": "Motorcycle Studies",
+      "category": "Motorcycles",
+      "cover": "IMG_6514.JPG",
+      "photos": [
+        { "file": "IMG_6514.JPG", "alt": "A red sport motorcycle under blue light in an industrial space" },
+        { "file": "IMG_6513.JPG", "alt": "Side view of a dark motorcycle in warm light" },
+        { "file": "IMG_6181.JPG", "alt": "A white motorcycle parked in shadow beside dense foliage" },
+        { "file": "IMG_6227.JPG", "alt": "A rider on a motorcycle against a hazy, open landscape" },
+        { "file": "IMG_7668.JPG", "alt": "A motorcyclist in sunlight with hills and bare trees behind" },
+        { "file": "IMG_9517.JPG", "alt": "A motorcyclist in a tilted composition on a tree-lined road" },
+        { "file": "IMG_9311.JPG", "alt": "A motorcycle stands beside a rust-colored wall" },
+        { "file": "IMG_6881.JPG", "alt": "Red dirt bikes lined up inside an event display" },
+        { "file": "IMG_6967.JPG", "alt": "A red motorcycle on a platform under a row of warm lights" }
+      ]
+    },
+    {
+      "title": "Street Portraits",
+      "category": "Portrait Photography",
+      "section": "Editorial & Lifestyle",
+      "cover": "IMG_1628.JPG",
+      "photos": [
+        { "file": "IMG_1107.JPG", "alt": "A woman in sunglasses photographed against bright street light" },
+        { "file": "IMG_1624.JPG", "alt": "A woman in a dark top and pale trousers walks beside parked vehicles" },
+        { "file": "IMG_1627.JPG", "alt": "A woman in profile holding a cup on the steps of a building" },
+        { "file": "IMG_1628.JPG", "alt": "A close portrait of a woman in sunglasses walking past shop windows" }
+      ]
+    },
+    {
+      "title": "Motocross",
+      "category": "Sports Photography",
+      "section": "Sports & Outdoors",
+      "photos": [
+        { "file": "IMG_1958.JPG", "alt": "A motocross rider turns through a high cloud of brown dust" },
+        { "file": "IMG_1962.JPG", "alt": "Two dirt bike riders crest a rise in a black-and-white frame" },
+        { "file": "IMG_1966.JPG", "alt": "A rider in red leans a dirt bike through a dusty bend" },
+        { "file": "IMG_1970.JPG", "alt": "Close low-angle view of a rider throwing dirt through a corner" },
+        { "file": "IMG_4745.JPG", "alt": "A rider in fluorescent green disappears into a plume of dust" },
+        { "file": "IMG_5931.JPG", "alt": "A small rider crosses a dust cloud beneath a palm tree" },
+        { "file": "IMG_6222.JPG", "alt": "A rider in bright gear moves along a red dirt track" },
+        { "file": "IMG_6223.JPG", "alt": "Rear view of a rider leaning into a dusty turn" },
+        { "file": "IMG_6225.JPG", "alt": "A rider heads toward the camera along a pale dirt course" },
+        { "file": "IMG_6879.JPG", "alt": "A close trackside view of helmets, riders, and flying dust" },
+        { "file": "IMG_6884.JPG", "alt": "A dirt bike rider lifts the front wheel near the crowd" },
+        { "file": "IMG_6892.JPG", "alt": "Several motocross riders spread across a dusty track" },
+        { "file": "IMG_6970.JPG", "alt": "A motorcycle crosses a cloud of sand under a floodlight" },
+        { "file": "IMG_6973.JPG", "alt": "A motocross rider stands on the pegs under a warm floodlight" },
+        { "file": "IMG_7768.JPG", "alt": "A black-and-white panning photograph of a rider in motion" }
+      ]
+    },
+    {
+      "title": "In the Open",
+      "category": "Nature Photography",
+      "section": "Sports & Outdoors",
+      "cover": "IMG_5556.JPG",
+      "photos": [
+        { "file": "IMG_1181.JPG", "alt": "A mountain ridge catches the last orange light under dark clouds" },
+        { "file": "IMG_5556.JPG", "alt": "Tree branches frame distant mountains and mist under a dark teal sky" },
+        { "file": "IMG_7480.JPEG", "alt": "A diptych of rippling water and a mountain ridge in orange light" },
+        { "file": "IMG_8050.JPG", "alt": "Yellow flowers photographed with soft motion blur" }
+      ]
+    },
+    {
+      "title": "Concert Lights",
+      "category": "Event Photography",
+      "section": "Documentary",
+      "photos": [
+        { "file": "IMG_6897.JPG", "alt": "A concert crowd in silhouette beneath red and orange stage lights" },
+        { "file": "IMG_6900.JPG", "alt": "Blue spotlights cut across a dark concert stage and crowd" }
+      ]
+    },
+    {
+      "title": "Street & Light",
+      "category": "Street Photography",
+      "section": "Street & Architecture",
+      "cover": "IMG_7840.JPG",
+      "photos": [
+        { "file": "IMG_7840.JPG", "alt": "Vehicle light trails cross in front of a red-lit clock tower at night" },
+        { "file": "IMG_7769.JPG", "alt": "People wait beside a city crossing beneath a red traffic light" },
+        { "file": "IMG_5605.JPG", "alt": "A red facade with arched windows seen through greenery" },
+        { "file": "IMG_7843.JPG", "alt": "A narrow street lined with balconies, signs, and scooters" },
+        { "file": "IMG_7845.JPG", "alt": "Colorful old facades and balconies from a narrow street" }
+      ]
+    },
+    {
+      "title": "Night Ride",
+      "category": "Creative Photography",
+      "cover": "IMG_6790.JPG",
+      "photos": [
+        { "file": "IMG_6790.JPG", "alt": "A helmeted rider framed by an orange arc and blue street lighting" },
+        { "file": "IMG_0746.JPG", "alt": "A night rider stands amid orange light trails on wet pavement" },
+        { "file": "IMG_6788.JPG", "alt": "Blue light outlines a rider on a dark wet road" },
+        { "file": "IMG_6228.JPG", "alt": "Red and blue lights surround a motorcyclist at night" },
+        { "file": "IMG_6226.JPG", "alt": "Headlights glow through a dark, hazy motorcycle scene" },
+        { "file": "IMG_9368.JPG", "alt": "Black-and-white double exposure of a helmeted rider" }
+      ]
+    }
+  ]
+}

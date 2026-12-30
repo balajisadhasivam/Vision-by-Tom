@@ -1,0 +1,978 @@
+{
+  "hero": {
+    "alt": "A motorcyclist splashes through a stretch of water against dense green foliage",
+    "projectId": "behance-himalayan-450",
+    "width": 6000,
+    "height": 3314,
+    "sources": [
+      {
+        "width": 640,
+        "file": "photos/gallery-emIQlv/hero-640.webp"
+      },
+      {
+        "width": 1280,
+        "file": "photos/gallery-emIQlv/hero-1280.webp"
+      },
+      {
+        "width": 1920,
+        "file": "photos/gallery-emIQlv/hero-1920.webp"
+      },
+      {
+        "width": 2560,
+        "file": "photos/gallery-emIQlv/hero-2560.webp"
+      }
+    ]
+  },
+  "about": {
+    "alt": "Side profile of a helmeted rider beneath sunlit trees",
+    "width": 4000,
+    "height": 6000,
+    "sources": [
+      {
+        "width": 640,
+        "file": "photos/gallery-emIQlv/about-640.webp"
+      },
+      {
+        "width": 1280,
+        "file": "photos/gallery-emIQlv/about-1280.webp"
+      },
+      {
+        "width": 1920,
+        "file": "photos/gallery-emIQlv/about-1920.webp"
+      },
+      {
+        "width": 2560,
+        "file": "photos/gallery-emIQlv/about-2560.webp"
+      }
+    ]
+  },
+  "projects": [
+    {
+      "id": "project-1",
+      "title": "On the Road",
+      "category": "Motorcycles",
+      "cover": {
+        "alt": "A motorcyclist leans into a bend on a sunlit forest road",
+        "width": 6000,
+        "height": 4000,
+        "sources": [
+          {
+            "width": 640,
+            "file": "photos/gallery-emIQlv/project-1-1-640.webp"
+          },
+          {
+            "width": 1280,
+            "file": "photos/gallery-emIQlv/project-1-1-1280.webp"
+          },
+          {
+            "width": 1920,
+            "file": "photos/gallery-emIQlv/project-1-1-1920.webp"
+          },
+          {
+            "width": 2560,
+            "file": "photos/gallery-emIQlv/project-1-1-2560.webp"
+          }
+        ]
+      },
+      "photos": [
+        {
+          "alt": "A motorcyclist leans into a bend on a sunlit forest road",
+          "width": 6000,
+          "height": 4000,
+          "sources": [
+            {
+              "width": 640,
+              "file": "photos/gallery-emIQlv/project-1-1-640.webp"
+            },
+            {
+              "width": 1280,
+              "file": "photos/gallery-emIQlv/project-1-1-1280.webp"
+            },
+            {
+              "width": 1920,
+              "file": "photos/gallery-emIQlv/project-1-1-1920.webp"
+            },
+            {
+              "width": 2560,
+              "file": "photos/gallery-emIQlv/project-1-1-2560.webp"
+            }
+          ]
+        },
+        {
+          "alt": "A rider rounds a bend with the trees blurred behind them",
+          "width": 4000,
+          "height": 6000,
+          "sources": [
+            {
+              "width": 640,
+              "file": "photos/gallery-emIQlv/project-1-2-640.webp"
+            },
+            {
+              "width": 1280,
+              "file": "photos/gallery-emIQlv/project-1-2-1280.webp"
+            },
+            {
+              "width": 1920,
+              "file": "photos/gallery-emIQlv/project-1-2-1920.webp"
+            },
+            {
+              "width": 2560,
+              "file": "photos/gallery-emIQlv/project-1-2-2560.webp"
+            }
+          ]
+        },
+        {
+          "alt": "A headlight leads a motorcycle along a shaded curve",
+          "width": 4000,
+          "height": 6000,
+          "sources": [
+            {
+              "width": 640,
+              "file": "photos/gallery-emIQlv/project-1-3-640.webp"
+            },
+            {
+              "width": 1280,
+              "file": "photos/gallery-emIQlv/project-1-3-1280.webp"
+            },
+            {
+              "width": 1920,
+              "file": "photos/gallery-emIQlv/project-1-3-1920.webp"
+            },
+            {
+              "width": 2560,
+              "file": "photos/gallery-emIQlv/project-1-3-2560.webp"
+            }
+          ]
+        },
+        {
+          "alt": "A motorcycle approaches down a narrow street lined with storefronts",
+          "width": 4000,
+          "height": 6000,
+          "sources": [
+            {
+              "width": 640,
+              "file": "photos/gallery-emIQlv/project-1-4-640.webp"
+            },
+            {
+              "width": 1280,
+              "file": "photos/gallery-emIQlv/project-1-4-1280.webp"
+            },
+            {
+              "width": 1920,
+              "file": "photos/gallery-emIQlv/project-1-4-1920.webp"
+            },
+            {
+              "width": 2560,
+              "file": "photos/gallery-emIQlv/project-1-4-2560.webp"
+            }
+          ]
+        },
+        {
+          "alt": "A rider passes cars on a wooded hillside road",
+          "width": 4000,
+          "height": 6000,
+          "sources": [
+            {
+              "width": 640,
+              "file": "photos/gallery-emIQlv/project-1-5-640.webp"
+            },
+            {
+              "width": 1280,
+              "file": "photos/gallery-emIQlv/project-1-5-1280.webp"
+            },
+            {
+              "width": 1920,
+              "file": "photos/gallery-emIQlv/project-1-5-1920.webp"
+            },
+            {
+              "width": 2560,
+              "file": "photos/gallery-emIQlv/project-1-5-2560.webp"
+            }
+          ]
+        },
+        {
+          "alt": "Close view of a motorcyclist riding in low evening light",
+          "width": 4000,
+          "height": 6000,
+          "sources": [
+            {
+              "width": 640,
+              "file": "photos/gallery-emIQlv/project-1-6-640.webp"
+            },
+            {
+              "width": 1280,
+              "file": "photos/gallery-emIQlv/project-1-6-1280.webp"
+            },
+            {
+              "width": 1920,
+              "file": "photos/gallery-emIQlv/project-1-6-1920.webp"
+            },
+            {
+              "width": 2560,
+              "file": "photos/gallery-emIQlv/project-1-6-2560.webp"
+            }
+          ]
+        },
+        {
+          "alt": "A motorcycle follows the center line beneath an arch of sunlit trees",
+          "width": 4000,
+          "height": 6000,
+          "sources": [
+            {
+              "width": 640,
+              "file": "photos/gallery-emIQlv/project-1-7-640.webp"
+            },
+            {
+              "width": 1280,
+              "file": "photos/gallery-emIQlv/project-1-7-1280.webp"
+            },
+            {
+              "width": 1920,
+              "file": "photos/gallery-emIQlv/project-1-7-1920.webp"
+            },
+            {
+              "width": 2560,
+              "file": "photos/gallery-emIQlv/project-1-7-2560.webp"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "project-2",
+      "title": "Last Light",
+      "category": "Motorcycles",
+      "cover": {
+        "alt": "Low sun flares around a rider standing beside a motorcycle in a field",
+        "width": 4000,
+        "height": 6000,
+        "sources": [
+          {
+            "width": 640,
+            "file": "photos/gallery-emIQlv/project-2-1-640.webp"
+          },
+          {
+            "width": 1280,
+            "file": "photos/gallery-emIQlv/project-2-1-1280.webp"
+          },
+          {
+            "width": 1920,
+            "file": "photos/gallery-emIQlv/project-2-1-1920.webp"
+          },
+          {
+            "width": 2560,
+            "file": "photos/gallery-emIQlv/project-2-1-2560.webp"
+          }
+        ]
+      },
+      "photos": [
+        {
+          "alt": "Low sun flares around a rider standing beside a motorcycle in a field",
+          "width": 4000,
+          "height": 6000,
+          "sources": [
+            {
+              "width": 640,
+              "file": "photos/gallery-emIQlv/project-2-1-640.webp"
+            },
+            {
+              "width": 1280,
+              "file": "photos/gallery-emIQlv/project-2-1-1280.webp"
+            },
+            {
+              "width": 1920,
+              "file": "photos/gallery-emIQlv/project-2-1-1920.webp"
+            },
+            {
+              "width": 2560,
+              "file": "photos/gallery-emIQlv/project-2-1-2560.webp"
+            }
+          ]
+        },
+        {
+          "alt": "A pale motorcycle tank and the edge of a rider’s silhouette at dusk",
+          "width": 4000,
+          "height": 6000,
+          "sources": [
+            {
+              "width": 640,
+              "file": "photos/gallery-emIQlv/project-2-2-640.webp"
+            },
+            {
+              "width": 1280,
+              "file": "photos/gallery-emIQlv/project-2-2-1280.webp"
+            },
+            {
+              "width": 1920,
+              "file": "photos/gallery-emIQlv/project-2-2-1920.webp"
+            },
+            {
+              "width": 2560,
+              "file": "photos/gallery-emIQlv/project-2-2-2560.webp"
+            }
+          ]
+        },
+        {
+          "alt": "A rider approaches head-on through tall grass with the headlight lit",
+          "width": 2611,
+          "height": 3264,
+          "sources": [
+            {
+              "width": 640,
+              "file": "photos/gallery-emIQlv/project-2-3-640.webp"
+            },
+            {
+              "width": 1280,
+              "file": "photos/gallery-emIQlv/project-2-3-1280.webp"
+            },
+            {
+              "width": 1920,
+              "file": "photos/gallery-emIQlv/project-2-3-1920.webp"
+            },
+            {
+              "width": 2560,
+              "file": "photos/gallery-emIQlv/project-2-3-2560.webp"
+            }
+          ]
+        },
+        {
+          "alt": "A rider seen from behind beside a parked motorcycle under an open sky",
+          "width": 4000,
+          "height": 6000,
+          "sources": [
+            {
+              "width": 640,
+              "file": "photos/gallery-emIQlv/project-2-4-640.webp"
+            },
+            {
+              "width": 1280,
+              "file": "photos/gallery-emIQlv/project-2-4-1280.webp"
+            },
+            {
+              "width": 1920,
+              "file": "photos/gallery-emIQlv/project-2-4-1920.webp"
+            },
+            {
+              "width": 2560,
+              "file": "photos/gallery-emIQlv/project-2-4-2560.webp"
+            }
+          ]
+        },
+        {
+          "alt": "A distant motorcyclist on a narrow track through scrubland",
+          "width": 4000,
+          "height": 6000,
+          "sources": [
+            {
+              "width": 640,
+              "file": "photos/gallery-emIQlv/project-2-5-640.webp"
+            },
+            {
+              "width": 1280,
+              "file": "photos/gallery-emIQlv/project-2-5-1280.webp"
+            },
+            {
+              "width": 1920,
+              "file": "photos/gallery-emIQlv/project-2-5-1920.webp"
+            },
+            {
+              "width": 2560,
+              "file": "photos/gallery-emIQlv/project-2-5-2560.webp"
+            }
+          ]
+        },
+        {
+          "alt": "A motorcycle advances between low bushes in soft evening light",
+          "width": 2798,
+          "height": 4197,
+          "sources": [
+            {
+              "width": 640,
+              "file": "photos/gallery-emIQlv/project-2-6-640.webp"
+            },
+            {
+              "width": 1280,
+              "file": "photos/gallery-emIQlv/project-2-6-1280.webp"
+            },
+            {
+              "width": 1920,
+              "file": "photos/gallery-emIQlv/project-2-6-1920.webp"
+            },
+            {
+              "width": 2560,
+              "file": "photos/gallery-emIQlv/project-2-6-2560.webp"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "project-3",
+      "title": "Through the Water",
+      "category": "Motorcycles",
+      "cover": {
+        "alt": "A headlight shines through spray as a motorcycle rides toward the camera",
+        "width": 4000,
+        "height": 5000,
+        "sources": [
+          {
+            "width": 640,
+            "file": "photos/gallery-emIQlv/project-3-2-640.webp"
+          },
+          {
+            "width": 1280,
+            "file": "photos/gallery-emIQlv/project-3-2-1280.webp"
+          },
+          {
+            "width": 1920,
+            "file": "photos/gallery-emIQlv/project-3-2-1920.webp"
+          },
+          {
+            "width": 2560,
+            "file": "photos/gallery-emIQlv/project-3-2-2560.webp"
+          }
+        ]
+      },
+      "photos": [
+        {
+          "alt": "Side view of a rider and white motorcycle throwing up spray on a forest track",
+          "width": 5990,
+          "height": 3324,
+          "sources": [
+            {
+              "width": 640,
+              "file": "photos/gallery-emIQlv/project-3-1-640.webp"
+            },
+            {
+              "width": 1280,
+              "file": "photos/gallery-emIQlv/project-3-1-1280.webp"
+            },
+            {
+              "width": 1920,
+              "file": "photos/gallery-emIQlv/project-3-1-1920.webp"
+            },
+            {
+              "width": 2560,
+              "file": "photos/gallery-emIQlv/project-3-1-2560.webp"
+            }
+          ]
+        },
+        {
+          "alt": "A headlight shines through spray as a motorcycle rides toward the camera",
+          "width": 4000,
+          "height": 5000,
+          "sources": [
+            {
+              "width": 640,
+              "file": "photos/gallery-emIQlv/project-3-2-640.webp"
+            },
+            {
+              "width": 1280,
+              "file": "photos/gallery-emIQlv/project-3-2-1280.webp"
+            },
+            {
+              "width": 1920,
+              "file": "photos/gallery-emIQlv/project-3-2-1920.webp"
+            },
+            {
+              "width": 2560,
+              "file": "photos/gallery-emIQlv/project-3-2-2560.webp"
+            }
+          ]
+        },
+        {
+          "alt": "Close view of boots and a motorcycle wheel seen through leaves and water spray",
+          "width": 2624,
+          "height": 3936,
+          "sources": [
+            {
+              "width": 640,
+              "file": "photos/gallery-emIQlv/project-3-3-640.webp"
+            },
+            {
+              "width": 1280,
+              "file": "photos/gallery-emIQlv/project-3-3-1280.webp"
+            },
+            {
+              "width": 1920,
+              "file": "photos/gallery-emIQlv/project-3-3-1920.webp"
+            },
+            {
+              "width": 2560,
+              "file": "photos/gallery-emIQlv/project-3-3-2560.webp"
+            }
+          ]
+        },
+        {
+          "alt": "A rider faces the camera on a dark, wet forest track",
+          "width": 4000,
+          "height": 6000,
+          "sources": [
+            {
+              "width": 640,
+              "file": "photos/gallery-emIQlv/project-3-4-640.webp"
+            },
+            {
+              "width": 1280,
+              "file": "photos/gallery-emIQlv/project-3-4-1280.webp"
+            },
+            {
+              "width": 1920,
+              "file": "photos/gallery-emIQlv/project-3-4-1920.webp"
+            },
+            {
+              "width": 2560,
+              "file": "photos/gallery-emIQlv/project-3-4-2560.webp"
+            }
+          ]
+        },
+        {
+          "alt": "A motorcycle crosses shallow water with sunlight filtering through the trees",
+          "width": 2624,
+          "height": 3936,
+          "sources": [
+            {
+              "width": 640,
+              "file": "photos/gallery-emIQlv/project-3-5-640.webp"
+            },
+            {
+              "width": 1280,
+              "file": "photos/gallery-emIQlv/project-3-5-1280.webp"
+            },
+            {
+              "width": 1920,
+              "file": "photos/gallery-emIQlv/project-3-5-1920.webp"
+            },
+            {
+              "width": 2560,
+              "file": "photos/gallery-emIQlv/project-3-5-2560.webp"
+            }
+          ]
+        },
+        {
+          "alt": "A rider steers through a puddle on a winding woodland road",
+          "width": 4000,
+          "height": 6000,
+          "sources": [
+            {
+              "width": 640,
+              "file": "photos/gallery-emIQlv/project-3-6-640.webp"
+            },
+            {
+              "width": 1280,
+              "file": "photos/gallery-emIQlv/project-3-6-1280.webp"
+            },
+            {
+              "width": 1920,
+              "file": "photos/gallery-emIQlv/project-3-6-1920.webp"
+            },
+            {
+              "width": 2560,
+              "file": "photos/gallery-emIQlv/project-3-6-2560.webp"
+            }
+          ]
+        },
+        {
+          "alt": "Low rear view of a motorcycle tire kicking up water",
+          "width": 4000,
+          "height": 6000,
+          "sources": [
+            {
+              "width": 640,
+              "file": "photos/gallery-emIQlv/project-3-7-640.webp"
+            },
+            {
+              "width": 1280,
+              "file": "photos/gallery-emIQlv/project-3-7-1280.webp"
+            },
+            {
+              "width": 1920,
+              "file": "photos/gallery-emIQlv/project-3-7-1920.webp"
+            },
+            {
+              "width": 2560,
+              "file": "photos/gallery-emIQlv/project-3-7-2560.webp"
+            }
+          ]
+        },
+        {
+          "alt": "A white motorcycle and rider framed close against the green undergrowth",
+          "width": 2624,
+          "height": 3936,
+          "sources": [
+            {
+              "width": 640,
+              "file": "photos/gallery-emIQlv/project-3-8-640.webp"
+            },
+            {
+              "width": 1280,
+              "file": "photos/gallery-emIQlv/project-3-8-1280.webp"
+            },
+            {
+              "width": 1920,
+              "file": "photos/gallery-emIQlv/project-3-8-1920.webp"
+            },
+            {
+              "width": 2560,
+              "file": "photos/gallery-emIQlv/project-3-8-2560.webp"
+            }
+          ]
+        },
+        {
+          "alt": "A motorcycle parked beside a quiet lane under tall trees",
+          "width": 4000,
+          "height": 6000,
+          "sources": [
+            {
+              "width": 640,
+              "file": "photos/gallery-emIQlv/project-3-9-640.webp"
+            },
+            {
+              "width": 1280,
+              "file": "photos/gallery-emIQlv/project-3-9-1280.webp"
+            },
+            {
+              "width": 1920,
+              "file": "photos/gallery-emIQlv/project-3-9-1920.webp"
+            },
+            {
+              "width": 2560,
+              "file": "photos/gallery-emIQlv/project-3-9-2560.webp"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "project-4",
+      "title": "Cars in the City",
+      "category": "Cars",
+      "cover": {
+        "alt": "A red sports car passes a bright storefront at night with motion blur across the street",
+        "width": 6000,
+        "height": 3375,
+        "sources": [
+          {
+            "width": 640,
+            "file": "photos/gallery-emIQlv/project-4-1-640.webp"
+          },
+          {
+            "width": 1280,
+            "file": "photos/gallery-emIQlv/project-4-1-1280.webp"
+          },
+          {
+            "width": 1920,
+            "file": "photos/gallery-emIQlv/project-4-1-1920.webp"
+          },
+          {
+            "width": 2560,
+            "file": "photos/gallery-emIQlv/project-4-1-2560.webp"
+          }
+        ]
+      },
+      "photos": [
+        {
+          "alt": "A red sports car passes a bright storefront at night with motion blur across the street",
+          "width": 6000,
+          "height": 3375,
+          "sources": [
+            {
+              "width": 640,
+              "file": "photos/gallery-emIQlv/project-4-1-640.webp"
+            },
+            {
+              "width": 1280,
+              "file": "photos/gallery-emIQlv/project-4-1-1280.webp"
+            },
+            {
+              "width": 1920,
+              "file": "photos/gallery-emIQlv/project-4-1-1920.webp"
+            },
+            {
+              "width": 2560,
+              "file": "photos/gallery-emIQlv/project-4-1-2560.webp"
+            }
+          ]
+        },
+        {
+          "alt": "A Mercedes-Benz hood ornament silhouetted against a showroom window",
+          "width": 1707,
+          "height": 2560,
+          "sources": [
+            {
+              "width": 640,
+              "file": "photos/gallery-emIQlv/project-4-2-640.webp"
+            },
+            {
+              "width": 1280,
+              "file": "photos/gallery-emIQlv/project-4-2-1280.webp"
+            },
+            {
+              "width": 1707,
+              "file": "photos/gallery-emIQlv/project-4-2-1707.webp"
+            }
+          ]
+        },
+        {
+          "alt": "A white coupe parked beside a building at twilight",
+          "width": 3514,
+          "height": 4393,
+          "sources": [
+            {
+              "width": 640,
+              "file": "photos/gallery-emIQlv/project-4-3-640.webp"
+            },
+            {
+              "width": 1280,
+              "file": "photos/gallery-emIQlv/project-4-3-1280.webp"
+            },
+            {
+              "width": 1920,
+              "file": "photos/gallery-emIQlv/project-4-3-1920.webp"
+            },
+            {
+              "width": 2560,
+              "file": "photos/gallery-emIQlv/project-4-3-2560.webp"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "project-5",
+      "title": "Metal & Light",
+      "category": "Motorcycles",
+      "cover": {
+        "alt": "A red and black motorcycle parked before a dark metal wall",
+        "width": 2560,
+        "height": 1707,
+        "sources": [
+          {
+            "width": 640,
+            "file": "photos/gallery-emIQlv/project-5-1-640.webp"
+          },
+          {
+            "width": 1280,
+            "file": "photos/gallery-emIQlv/project-5-1-1280.webp"
+          },
+          {
+            "width": 1920,
+            "file": "photos/gallery-emIQlv/project-5-1-1920.webp"
+          },
+          {
+            "width": 2560,
+            "file": "photos/gallery-emIQlv/project-5-1-2560.webp"
+          }
+        ]
+      },
+      "photos": [
+        {
+          "alt": "A red and black motorcycle parked before a dark metal wall",
+          "width": 2560,
+          "height": 1707,
+          "sources": [
+            {
+              "width": 640,
+              "file": "photos/gallery-emIQlv/project-5-1-640.webp"
+            },
+            {
+              "width": 1280,
+              "file": "photos/gallery-emIQlv/project-5-1-1280.webp"
+            },
+            {
+              "width": 1920,
+              "file": "photos/gallery-emIQlv/project-5-1-1920.webp"
+            },
+            {
+              "width": 2560,
+              "file": "photos/gallery-emIQlv/project-5-1-2560.webp"
+            }
+          ]
+        },
+        {
+          "alt": "A red motorcycle and its front wheel lit from the side in a dark garage",
+          "width": 4000,
+          "height": 6000,
+          "sources": [
+            {
+              "width": 640,
+              "file": "photos/gallery-emIQlv/project-5-2-640.webp"
+            },
+            {
+              "width": 1280,
+              "file": "photos/gallery-emIQlv/project-5-2-1280.webp"
+            },
+            {
+              "width": 1920,
+              "file": "photos/gallery-emIQlv/project-5-2-1920.webp"
+            },
+            {
+              "width": 2560,
+              "file": "photos/gallery-emIQlv/project-5-2-2560.webp"
+            }
+          ]
+        },
+        {
+          "alt": "Close-up of a black Triumph engine and curved exhaust pipe",
+          "width": 1707,
+          "height": 906,
+          "sources": [
+            {
+              "width": 640,
+              "file": "photos/gallery-emIQlv/project-5-3-640.webp"
+            },
+            {
+              "width": 1280,
+              "file": "photos/gallery-emIQlv/project-5-3-1280.webp"
+            },
+            {
+              "width": 1707,
+              "file": "photos/gallery-emIQlv/project-5-3-1707.webp"
+            }
+          ]
+        },
+        {
+          "alt": "A round motorcycle headlamp framed by warm, out-of-focus leaves",
+          "width": 4000,
+          "height": 6000,
+          "sources": [
+            {
+              "width": 640,
+              "file": "photos/gallery-emIQlv/project-5-4-640.webp"
+            },
+            {
+              "width": 1280,
+              "file": "photos/gallery-emIQlv/project-5-4-1280.webp"
+            },
+            {
+              "width": 1920,
+              "file": "photos/gallery-emIQlv/project-5-4-1920.webp"
+            },
+            {
+              "width": 2560,
+              "file": "photos/gallery-emIQlv/project-5-4-2560.webp"
+            }
+          ]
+        },
+        {
+          "alt": "Motorcycle bags and accessories displayed on a showroom wall",
+          "width": 1707,
+          "height": 2560,
+          "sources": [
+            {
+              "width": 640,
+              "file": "photos/gallery-emIQlv/project-5-5-640.webp"
+            },
+            {
+              "width": 1280,
+              "file": "photos/gallery-emIQlv/project-5-5-1280.webp"
+            },
+            {
+              "width": 1707,
+              "file": "photos/gallery-emIQlv/project-5-5-1707.webp"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "project-6",
+      "title": "After Dark",
+      "category": "Creative Photography",
+      "cover": {
+        "alt": "A helmeted rider lit in red and blue against a dark background",
+        "width": 4000,
+        "height": 5999,
+        "sources": [
+          {
+            "width": 640,
+            "file": "photos/gallery-emIQlv/project-6-1-640.webp"
+          },
+          {
+            "width": 1280,
+            "file": "photos/gallery-emIQlv/project-6-1-1280.webp"
+          },
+          {
+            "width": 1920,
+            "file": "photos/gallery-emIQlv/project-6-1-1920.webp"
+          },
+          {
+            "width": 2560,
+            "file": "photos/gallery-emIQlv/project-6-1-2560.webp"
+          }
+        ]
+      },
+      "photos": [
+        {
+          "alt": "A helmeted rider lit in red and blue against a dark background",
+          "width": 4000,
+          "height": 5999,
+          "sources": [
+            {
+              "width": 640,
+              "file": "photos/gallery-emIQlv/project-6-1-640.webp"
+            },
+            {
+              "width": 1280,
+              "file": "photos/gallery-emIQlv/project-6-1-1280.webp"
+            },
+            {
+              "width": 1920,
+              "file": "photos/gallery-emIQlv/project-6-1-1920.webp"
+            },
+            {
+              "width": 2560,
+              "file": "photos/gallery-emIQlv/project-6-1-2560.webp"
+            }
+          ]
+        },
+        {
+          "alt": "A car’s headlights shine through blue haze on a dark street",
+          "width": 4000,
+          "height": 6000,
+          "sources": [
+            {
+              "width": 640,
+              "file": "photos/gallery-emIQlv/project-6-2-640.webp"
+            },
+            {
+              "width": 1280,
+              "file": "photos/gallery-emIQlv/project-6-2-1280.webp"
+            },
+            {
+              "width": 1920,
+              "file": "photos/gallery-emIQlv/project-6-2-1920.webp"
+            },
+            {
+              "width": 2560,
+              "file": "photos/gallery-emIQlv/project-6-2-2560.webp"
+            }
+          ]
+        },
+        {
+          "alt": "A dark car rests under a tree canopy at blue hour",
+          "width": 3999,
+          "height": 6000,
+          "sources": [
+            {
+              "width": 640,
+              "file": "photos/gallery-emIQlv/project-6-3-640.webp"
+            },
+            {
+              "width": 1280,
+              "file": "photos/gallery-emIQlv/project-6-3-1280.webp"
+            },
+            {
+              "width": 1920,
+              "file": "photos/gallery-emIQlv/project-6-3-1920.webp"
+            },
+            {
+              "width": 2560,
+              "file": "photos/gallery-emIQlv/project-6-3-2560.webp"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

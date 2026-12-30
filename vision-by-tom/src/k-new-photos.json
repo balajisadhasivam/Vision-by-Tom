@@ -1,0 +1,1608 @@
+{
+  "hero": null,
+  "about": null,
+  "projects": [
+    {
+      "id": "k-new-photos-1",
+      "title": "Cars in Motion",
+      "category": "Cars",
+      "cover": {
+        "alt": "A red crossover approaches head-on along a tree-lined road",
+        "width": 7008,
+        "height": 4672,
+        "sources": [
+          {
+            "width": 640,
+            "file": "photos/gallery-U4EKvE/k-new-photos-1-1-640.webp"
+          },
+          {
+            "width": 1280,
+            "file": "photos/gallery-U4EKvE/k-new-photos-1-1-1280.webp"
+          },
+          {
+            "width": 1920,
+            "file": "photos/gallery-U4EKvE/k-new-photos-1-1-1920.webp"
+          },
+          {
+            "width": 2560,
+            "file": "photos/gallery-U4EKvE/k-new-photos-1-1-2560.webp"
+          }
+        ]
+      },
+      "photos": [
+        {
+          "alt": "A red crossover approaches head-on along a tree-lined road",
+          "width": 7008,
+          "height": 4672,
+          "sources": [
+            {
+              "width": 640,
+              "file": "photos/gallery-U4EKvE/k-new-photos-1-1-640.webp"
+            },
+            {
+              "width": 1280,
+              "file": "photos/gallery-U4EKvE/k-new-photos-1-1-1280.webp"
+            },
+            {
+              "width": 1920,
+              "file": "photos/gallery-U4EKvE/k-new-photos-1-1-1920.webp"
+            },
+            {
+              "width": 2560,
+              "file": "photos/gallery-U4EKvE/k-new-photos-1-1-2560.webp"
+            }
+          ]
+        },
+        {
+          "alt": "A red crossover moving through dappled light under green branches",
+          "width": 4672,
+          "height": 7008,
+          "sources": [
+            {
+              "width": 640,
+              "file": "photos/gallery-U4EKvE/k-new-photos-1-2-640.webp"
+            },
+            {
+              "width": 1280,
+              "file": "photos/gallery-U4EKvE/k-new-photos-1-2-1280.webp"
+            },
+            {
+              "width": 1920,
+              "file": "photos/gallery-U4EKvE/k-new-photos-1-2-1920.webp"
+            },
+            {
+              "width": 2560,
+              "file": "photos/gallery-U4EKvE/k-new-photos-1-2-2560.webp"
+            }
+          ]
+        },
+        {
+          "alt": "Three-quarter view of a red crossover on a shaded curve",
+          "width": 4672,
+          "height": 7008,
+          "sources": [
+            {
+              "width": 640,
+              "file": "photos/gallery-U4EKvE/k-new-photos-1-3-640.webp"
+            },
+            {
+              "width": 1280,
+              "file": "photos/gallery-U4EKvE/k-new-photos-1-3-1280.webp"
+            },
+            {
+              "width": 1920,
+              "file": "photos/gallery-U4EKvE/k-new-photos-1-3-1920.webp"
+            },
+            {
+              "width": 2560,
+              "file": "photos/gallery-U4EKvE/k-new-photos-1-3-2560.webp"
+            }
+          ]
+        },
+        {
+          "alt": "A red car on the road seen past the side of a white vehicle",
+          "width": 4000,
+          "height": 6000,
+          "sources": [
+            {
+              "width": 640,
+              "file": "photos/gallery-U4EKvE/k-new-photos-1-4-640.webp"
+            },
+            {
+              "width": 1280,
+              "file": "photos/gallery-U4EKvE/k-new-photos-1-4-1280.webp"
+            },
+            {
+              "width": 1920,
+              "file": "photos/gallery-U4EKvE/k-new-photos-1-4-1920.webp"
+            },
+            {
+              "width": 2560,
+              "file": "photos/gallery-U4EKvE/k-new-photos-1-4-2560.webp"
+            }
+          ]
+        },
+        {
+          "alt": "A dark car sends up dust on a road lined with palms",
+          "width": 4000,
+          "height": 6000,
+          "sources": [
+            {
+              "width": 640,
+              "file": "photos/gallery-U4EKvE/k-new-photos-1-5-640.webp"
+            },
+            {
+              "width": 1280,
+              "file": "photos/gallery-U4EKvE/k-new-photos-1-5-1280.webp"
+            },
+            {
+              "width": 1920,
+              "file": "photos/gallery-U4EKvE/k-new-photos-1-5-1920.webp"
+            },
+            {
+              "width": 2560,
+              "file": "photos/gallery-U4EKvE/k-new-photos-1-5-2560.webp"
+            }
+          ]
+        },
+        {
+          "alt": "A burgundy off-road vehicle in profile against an open sky",
+          "width": 4000,
+          "height": 5000,
+          "sources": [
+            {
+              "width": 640,
+              "file": "photos/gallery-U4EKvE/k-new-photos-1-6-640.webp"
+            },
+            {
+              "width": 1280,
+              "file": "photos/gallery-U4EKvE/k-new-photos-1-6-1280.webp"
+            },
+            {
+              "width": 1920,
+              "file": "photos/gallery-U4EKvE/k-new-photos-1-6-1920.webp"
+            },
+            {
+              "width": 2560,
+              "file": "photos/gallery-U4EKvE/k-new-photos-1-6-2560.webp"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "k-new-photos-2",
+      "title": "Motorcycle Studies",
+      "category": "Motorcycles",
+      "cover": {
+        "alt": "A red sport motorcycle under blue light in an industrial space",
+        "width": 4000,
+        "height": 6000,
+        "sources": [
+          {
+            "width": 640,
+            "file": "photos/gallery-U4EKvE/k-new-photos-2-1-640.webp"
+          },
+          {
+            "width": 1280,
+            "file": "photos/gallery-U4EKvE/k-new-photos-2-1-1280.webp"
+          },
+          {
+            "width": 1920,
+            "file": "photos/gallery-U4EKvE/k-new-photos-2-1-1920.webp"
+          },
+          {
+            "width": 2560,
+            "file": "photos/gallery-U4EKvE/k-new-photos-2-1-2560.webp"
+          }
+        ]
+      },
+      "photos": [
+        {
+          "alt": "A red sport motorcycle under blue light in an industrial space",
+          "width": 4000,
+          "height": 6000,
+          "sources": [
+            {
+              "width": 640,
+              "file": "photos/gallery-U4EKvE/k-new-photos-2-1-640.webp"
+            },
+            {
+              "width": 1280,
+              "file": "photos/gallery-U4EKvE/k-new-photos-2-1-1280.webp"
+            },
+            {
+              "width": 1920,
+              "file": "photos/gallery-U4EKvE/k-new-photos-2-1-1920.webp"
+            },
+            {
+              "width": 2560,
+              "file": "photos/gallery-U4EKvE/k-new-photos-2-1-2560.webp"
+            }
+          ]
+        },
+        {
+          "alt": "Side view of a dark motorcycle in warm light",
+          "width": 4672,
+          "height": 7008,
+          "sources": [
+            {
+              "width": 640,
+              "file": "photos/gallery-U4EKvE/k-new-photos-2-2-640.webp"
+            },
+            {
+              "width": 1280,
+              "file": "photos/gallery-U4EKvE/k-new-photos-2-2-1280.webp"
+            },
+            {
+              "width": 1920,
+              "file": "photos/gallery-U4EKvE/k-new-photos-2-2-1920.webp"
+            },
+            {
+              "width": 2560,
+              "file": "photos/gallery-U4EKvE/k-new-photos-2-2-2560.webp"
+            }
+          ]
+        },
+        {
+          "alt": "A white motorcycle parked in shadow beside dense foliage",
+          "width": 4672,
+          "height": 7008,
+          "sources": [
+            {
+              "width": 640,
+              "file": "photos/gallery-U4EKvE/k-new-photos-2-3-640.webp"
+            },
+            {
+              "width": 1280,
+              "file": "photos/gallery-U4EKvE/k-new-photos-2-3-1280.webp"
+            },
+            {
+              "width": 1920,
+              "file": "photos/gallery-U4EKvE/k-new-photos-2-3-1920.webp"
+            },
+            {
+              "width": 2560,
+              "file": "photos/gallery-U4EKvE/k-new-photos-2-3-2560.webp"
+            }
+          ]
+        },
+        {
+          "alt": "A rider on a motorcycle against a hazy, open landscape",
+          "width": 4672,
+          "height": 7008,
+          "sources": [
+            {
+              "width": 640,
+              "file": "photos/gallery-U4EKvE/k-new-photos-2-4-640.webp"
+            },
+            {
+              "width": 1280,
+              "file": "photos/gallery-U4EKvE/k-new-photos-2-4-1280.webp"
+            },
+            {
+              "width": 1920,
+              "file": "photos/gallery-U4EKvE/k-new-photos-2-4-1920.webp"
+            },
+            {
+              "width": 2560,
+              "file": "photos/gallery-U4EKvE/k-new-photos-2-4-2560.webp"
+            }
+          ]
+        },
+        {
+          "alt": "A motorcyclist in sunlight with hills and bare trees behind",
+          "width": 4672,
+          "height": 7008,
+          "sources": [
+            {
+              "width": 640,
+              "file": "photos/gallery-U4EKvE/k-new-photos-2-5-640.webp"
+            },
+            {
+              "width": 1280,
+              "file": "photos/gallery-U4EKvE/k-new-photos-2-5-1280.webp"
+            },
+            {
+              "width": 1920,
+              "file": "photos/gallery-U4EKvE/k-new-photos-2-5-1920.webp"
+            },
+            {
+              "width": 2560,
+              "file": "photos/gallery-U4EKvE/k-new-photos-2-5-2560.webp"
+            }
+          ]
+        },
+        {
+          "alt": "A motorcyclist in a tilted composition on a tree-lined road",
+          "width": 4672,
+          "height": 7008,
+          "sources": [
+            {
+              "width": 640,
+              "file": "photos/gallery-U4EKvE/k-new-photos-2-6-640.webp"
+            },
+            {
+              "width": 1280,
+              "file": "photos/gallery-U4EKvE/k-new-photos-2-6-1280.webp"
+            },
+            {
+              "width": 1920,
+              "file": "photos/gallery-U4EKvE/k-new-photos-2-6-1920.webp"
+            },
+            {
+              "width": 2560,
+              "file": "photos/gallery-U4EKvE/k-new-photos-2-6-2560.webp"
+            }
+          ]
+        },
+        {
+          "alt": "A motorcycle stands beside a rust-colored wall",
+          "width": 4672,
+          "height": 7008,
+          "sources": [
+            {
+              "width": 640,
+              "file": "photos/gallery-U4EKvE/k-new-photos-2-7-640.webp"
+            },
+            {
+              "width": 1280,
+              "file": "photos/gallery-U4EKvE/k-new-photos-2-7-1280.webp"
+            },
+            {
+              "width": 1920,
+              "file": "photos/gallery-U4EKvE/k-new-photos-2-7-1920.webp"
+            },
+            {
+              "width": 2560,
+              "file": "photos/gallery-U4EKvE/k-new-photos-2-7-2560.webp"
+            }
+          ]
+        },
+        {
+          "alt": "Red dirt bikes lined up inside an event display",
+          "width": 4672,
+          "height": 7008,
+          "sources": [
+            {
+              "width": 640,
+              "file": "photos/gallery-U4EKvE/k-new-photos-2-8-640.webp"
+            },
+            {
+              "width": 1280,
+              "file": "photos/gallery-U4EKvE/k-new-photos-2-8-1280.webp"
+            },
+            {
+              "width": 1920,
+              "file": "photos/gallery-U4EKvE/k-new-photos-2-8-1920.webp"
+            },
+            {
+              "width": 2560,
+              "file": "photos/gallery-U4EKvE/k-new-photos-2-8-2560.webp"
+            }
+          ]
+        },
+        {
+          "alt": "A red motorcycle on a platform under a row of warm lights",
+          "width": 3072,
+          "height": 4608,
+          "sources": [
+            {
+              "width": 640,
+              "file": "photos/gallery-U4EKvE/k-new-photos-2-9-640.webp"
+            },
+            {
+              "width": 1280,
+              "file": "photos/gallery-U4EKvE/k-new-photos-2-9-1280.webp"
+            },
+            {
+              "width": 1920,
+              "file": "photos/gallery-U4EKvE/k-new-photos-2-9-1920.webp"
+            },
+            {
+              "width": 2560,
+              "file": "photos/gallery-U4EKvE/k-new-photos-2-9-2560.webp"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "k-new-photos-3",
+      "title": "Street Portraits",
+      "category": "Portrait Photography",
+      "section": "Editorial & Lifestyle",
+      "cover": {
+        "alt": "A close portrait of a woman in sunglasses walking past shop windows",
+        "width": 4672,
+        "height": 7008,
+        "sources": [
+          {
+            "width": 640,
+            "file": "photos/gallery-U4EKvE/k-new-photos-3-4-640.webp"
+          },
+          {
+            "width": 1280,
+            "file": "photos/gallery-U4EKvE/k-new-photos-3-4-1280.webp"
+          },
+          {
+            "width": 1920,
+            "file": "photos/gallery-U4EKvE/k-new-photos-3-4-1920.webp"
+          },
+          {
+            "width": 2560,
+            "file": "photos/gallery-U4EKvE/k-new-photos-3-4-2560.webp"
+          }
+        ]
+      },
+      "photos": [
+        {
+          "alt": "A woman in sunglasses photographed against bright street light",
+          "width": 4672,
+          "height": 7008,
+          "sources": [
+            {
+              "width": 640,
+              "file": "photos/gallery-U4EKvE/k-new-photos-3-1-640.webp"
+            },
+            {
+              "width": 1280,
+              "file": "photos/gallery-U4EKvE/k-new-photos-3-1-1280.webp"
+            },
+            {
+              "width": 1920,
+              "file": "photos/gallery-U4EKvE/k-new-photos-3-1-1920.webp"
+            },
+            {
+              "width": 2560,
+              "file": "photos/gallery-U4EKvE/k-new-photos-3-1-2560.webp"
+            }
+          ]
+        },
+        {
+          "alt": "A woman in a dark top and pale trousers walks beside parked vehicles",
+          "width": 4672,
+          "height": 7008,
+          "sources": [
+            {
+              "width": 640,
+              "file": "photos/gallery-U4EKvE/k-new-photos-3-2-640.webp"
+            },
+            {
+              "width": 1280,
+              "file": "photos/gallery-U4EKvE/k-new-photos-3-2-1280.webp"
+            },
+            {
+              "width": 1920,
+              "file": "photos/gallery-U4EKvE/k-new-photos-3-2-1920.webp"
+            },
+            {
+              "width": 2560,
+              "file": "photos/gallery-U4EKvE/k-new-photos-3-2-2560.webp"
+            }
+          ]
+        },
+        {
+          "alt": "A woman in profile holding a cup on the steps of a building",
+          "width": 4672,
+          "height": 7008,
+          "sources": [
+            {
+              "width": 640,
+              "file": "photos/gallery-U4EKvE/k-new-photos-3-3-640.webp"
+            },
+            {
+              "width": 1280,
+              "file": "photos/gallery-U4EKvE/k-new-photos-3-3-1280.webp"
+            },
+            {
+              "width": 1920,
+              "file": "photos/gallery-U4EKvE/k-new-photos-3-3-1920.webp"
+            },
+            {
+              "width": 2560,
+              "file": "photos/gallery-U4EKvE/k-new-photos-3-3-2560.webp"
+            }
+          ]
+        },
+        {
+          "alt": "A close portrait of a woman in sunglasses walking past shop windows",
+          "width": 4672,
+          "height": 7008,
+          "sources": [
+            {
+              "width": 640,
+              "file": "photos/gallery-U4EKvE/k-new-photos-3-4-640.webp"
+            },
+            {
+              "width": 1280,
+              "file": "photos/gallery-U4EKvE/k-new-photos-3-4-1280.webp"
+            },
+            {
+              "width": 1920,
+              "file": "photos/gallery-U4EKvE/k-new-photos-3-4-1920.webp"
+            },
+            {
+              "width": 2560,
+              "file": "photos/gallery-U4EKvE/k-new-photos-3-4-2560.webp"
+            }
+          ]
+        },
+        {
+          "alt": "A couple standing in the glow of a streetlight beside a parked van",
+          "width": 1440,
+          "height": 1920,
+          "sources": [
+            {
+              "width": 480,
+              "file": "instagram/DQb0Nlek5JC/01-480.webp"
+            },
+            {
+              "width": 800,
+              "file": "instagram/DQb0Nlek5JC/01-800.webp"
+            },
+            {
+              "width": 1440,
+              "file": "instagram/DQb0Nlek5JC/01.jpg"
+            }
+          ],
+          "fullSize": "./instagram/DQb0Nlek5JC/01.jpg"
+        },
+        {
+          "alt": "A couple walking past brightly lit storefronts at night",
+          "width": 1440,
+          "height": 1920,
+          "sources": [
+            {
+              "width": 480,
+              "file": "instagram/DQb0Nlek5JC/04-480.webp"
+            },
+            {
+              "width": 800,
+              "file": "instagram/DQb0Nlek5JC/04-800.webp"
+            },
+            {
+              "width": 1440,
+              "file": "instagram/DQb0Nlek5JC/04.jpg"
+            }
+          ],
+          "fullSize": "./instagram/DQb0Nlek5JC/04.jpg"
+        },
+        {
+          "alt": "A couple beside a white van as a passing vehicle blurs across the foreground",
+          "width": 1440,
+          "height": 1920,
+          "sources": [
+            {
+              "width": 480,
+              "file": "instagram/DQb0Nlek5JC/08-480.webp"
+            },
+            {
+              "width": 800,
+              "file": "instagram/DQb0Nlek5JC/08-800.webp"
+            },
+            {
+              "width": 1440,
+              "file": "instagram/DQb0Nlek5JC/08.jpg"
+            }
+          ],
+          "fullSize": "./instagram/DQb0Nlek5JC/08.jpg"
+        },
+        {
+          "alt": "A couple embracing under an amber streetlight on a tree-lined road",
+          "width": 1440,
+          "height": 1920,
+          "sources": [
+            {
+              "width": 480,
+              "file": "instagram/DQb0Nlek5JC/09-480.webp"
+            },
+            {
+              "width": 800,
+              "file": "instagram/DQb0Nlek5JC/09-800.webp"
+            },
+            {
+              "width": 1440,
+              "file": "instagram/DQb0Nlek5JC/09.jpg"
+            }
+          ],
+          "fullSize": "./instagram/DQb0Nlek5JC/09.jpg"
+        },
+        {
+          "alt": "Close portrait of a couple backlit by golden street lighting",
+          "width": 1440,
+          "height": 1920,
+          "sources": [
+            {
+              "width": 480,
+              "file": "instagram/DQb0Nlek5JC/05-480.webp"
+            },
+            {
+              "width": 800,
+              "file": "instagram/DQb0Nlek5JC/05-800.webp"
+            },
+            {
+              "width": 1440,
+              "file": "instagram/DQb0Nlek5JC/05.jpg"
+            }
+          ],
+          "fullSize": "./instagram/DQb0Nlek5JC/05.jpg"
+        },
+        {
+          "alt": "A man in a red shirt and sunglasses walking along a sunlit street lined with scooters",
+          "width": 4672,
+          "height": 7008,
+          "sources": [
+            {
+              "width": 640,
+              "file": "photos/street-portraits/walking-640.webp"
+            },
+            {
+              "width": 1280,
+              "file": "photos/street-portraits/walking-1280.webp"
+            },
+            {
+              "width": 1920,
+              "file": "photos/street-portraits/walking-1920.webp"
+            },
+            {
+              "width": 2560,
+              "file": "photos/street-portraits/walking-2560.webp"
+            },
+            {
+              "width": 4672,
+              "file": "photos/street-portraits/walking.jpg"
+            }
+          ],
+          "fullSize": "./photos/street-portraits/walking.jpg"
+        },
+        {
+          "alt": "A man in sunglasses leaning against a green folding shop gate",
+          "width": 4672,
+          "height": 7008,
+          "sources": [
+            {
+              "width": 640,
+              "file": "photos/street-portraits/gate-640.webp"
+            },
+            {
+              "width": 1280,
+              "file": "photos/street-portraits/gate-1280.webp"
+            },
+            {
+              "width": 1920,
+              "file": "photos/street-portraits/gate-1920.webp"
+            },
+            {
+              "width": 2560,
+              "file": "photos/street-portraits/gate-2560.webp"
+            },
+            {
+              "width": 4672,
+              "file": "photos/street-portraits/gate.jpg"
+            }
+          ],
+          "fullSize": "./photos/street-portraits/gate.jpg"
+        },
+        {
+          "alt": "A man in a red shirt seated on the hood of a red car on a busy street",
+          "width": 4672,
+          "height": 7008,
+          "sources": [
+            {
+              "width": 640,
+              "file": "photos/street-portraits/red-car-640.webp"
+            },
+            {
+              "width": 1280,
+              "file": "photos/street-portraits/red-car-1280.webp"
+            },
+            {
+              "width": 1920,
+              "file": "photos/street-portraits/red-car-1920.webp"
+            },
+            {
+              "width": 2560,
+              "file": "photos/street-portraits/red-car-2560.webp"
+            },
+            {
+              "width": 4672,
+              "file": "photos/street-portraits/red-car.jpg"
+            }
+          ],
+          "fullSize": "./photos/street-portraits/red-car.jpg"
+        }
+      ]
+    },
+    {
+      "id": "k-new-photos-4",
+      "title": "Motocross",
+      "category": "Sports Photography",
+      "section": "Sports & Outdoors",
+      "cover": {
+        "alt": "A motocross rider turns through a high cloud of brown dust",
+        "width": 4672,
+        "height": 7008,
+        "sources": [
+          {
+            "width": 640,
+            "file": "photos/gallery-U4EKvE/k-new-photos-4-1-640.webp"
+          },
+          {
+            "width": 1280,
+            "file": "photos/gallery-U4EKvE/k-new-photos-4-1-1280.webp"
+          },
+          {
+            "width": 1920,
+            "file": "photos/gallery-U4EKvE/k-new-photos-4-1-1920.webp"
+          },
+          {
+            "width": 2560,
+            "file": "photos/gallery-U4EKvE/k-new-photos-4-1-2560.webp"
+          }
+        ]
+      },
+      "photos": [
+        {
+          "alt": "A motocross rider turns through a high cloud of brown dust",
+          "width": 4672,
+          "height": 7008,
+          "sources": [
+            {
+              "width": 640,
+              "file": "photos/gallery-U4EKvE/k-new-photos-4-1-640.webp"
+            },
+            {
+              "width": 1280,
+              "file": "photos/gallery-U4EKvE/k-new-photos-4-1-1280.webp"
+            },
+            {
+              "width": 1920,
+              "file": "photos/gallery-U4EKvE/k-new-photos-4-1-1920.webp"
+            },
+            {
+              "width": 2560,
+              "file": "photos/gallery-U4EKvE/k-new-photos-4-1-2560.webp"
+            }
+          ]
+        },
+        {
+          "alt": "Two dirt bike riders crest a rise in a black-and-white frame",
+          "width": 4672,
+          "height": 7008,
+          "sources": [
+            {
+              "width": 640,
+              "file": "photos/gallery-U4EKvE/k-new-photos-4-2-640.webp"
+            },
+            {
+              "width": 1280,
+              "file": "photos/gallery-U4EKvE/k-new-photos-4-2-1280.webp"
+            },
+            {
+              "width": 1920,
+              "file": "photos/gallery-U4EKvE/k-new-photos-4-2-1920.webp"
+            },
+            {
+              "width": 2560,
+              "file": "photos/gallery-U4EKvE/k-new-photos-4-2-2560.webp"
+            }
+          ]
+        },
+        {
+          "alt": "A rider in red leans a dirt bike through a dusty bend",
+          "width": 4672,
+          "height": 7008,
+          "sources": [
+            {
+              "width": 640,
+              "file": "photos/gallery-U4EKvE/k-new-photos-4-3-640.webp"
+            },
+            {
+              "width": 1280,
+              "file": "photos/gallery-U4EKvE/k-new-photos-4-3-1280.webp"
+            },
+            {
+              "width": 1920,
+              "file": "photos/gallery-U4EKvE/k-new-photos-4-3-1920.webp"
+            },
+            {
+              "width": 2560,
+              "file": "photos/gallery-U4EKvE/k-new-photos-4-3-2560.webp"
+            }
+          ]
+        },
+        {
+          "alt": "Close low-angle view of a rider throwing dirt through a corner",
+          "width": 4672,
+          "height": 7008,
+          "sources": [
+            {
+              "width": 640,
+              "file": "photos/gallery-U4EKvE/k-new-photos-4-4-640.webp"
+            },
+            {
+              "width": 1280,
+              "file": "photos/gallery-U4EKvE/k-new-photos-4-4-1280.webp"
+            },
+            {
+              "width": 1920,
+              "file": "photos/gallery-U4EKvE/k-new-photos-4-4-1920.webp"
+            },
+            {
+              "width": 2560,
+              "file": "photos/gallery-U4EKvE/k-new-photos-4-4-2560.webp"
+            }
+          ]
+        },
+        {
+          "alt": "A rider in fluorescent green disappears into a plume of dust",
+          "width": 3915,
+          "height": 5872,
+          "sources": [
+            {
+              "width": 640,
+              "file": "photos/gallery-U4EKvE/k-new-photos-4-5-640.webp"
+            },
+            {
+              "width": 1280,
+              "file": "photos/gallery-U4EKvE/k-new-photos-4-5-1280.webp"
+            },
+            {
+              "width": 1920,
+              "file": "photos/gallery-U4EKvE/k-new-photos-4-5-1920.webp"
+            },
+            {
+              "width": 2560,
+              "file": "photos/gallery-U4EKvE/k-new-photos-4-5-2560.webp"
+            }
+          ]
+        },
+        {
+          "alt": "A small rider crosses a dust cloud beneath a palm tree",
+          "width": 4672,
+          "height": 7008,
+          "sources": [
+            {
+              "width": 640,
+              "file": "photos/gallery-U4EKvE/k-new-photos-4-6-640.webp"
+            },
+            {
+              "width": 1280,
+              "file": "photos/gallery-U4EKvE/k-new-photos-4-6-1280.webp"
+            },
+            {
+              "width": 1920,
+              "file": "photos/gallery-U4EKvE/k-new-photos-4-6-1920.webp"
+            },
+            {
+              "width": 2560,
+              "file": "photos/gallery-U4EKvE/k-new-photos-4-6-2560.webp"
+            }
+          ]
+        },
+        {
+          "alt": "A rider in bright gear moves along a red dirt track",
+          "width": 3999,
+          "height": 6000,
+          "sources": [
+            {
+              "width": 640,
+              "file": "photos/gallery-U4EKvE/k-new-photos-4-7-640.webp"
+            },
+            {
+              "width": 1280,
+              "file": "photos/gallery-U4EKvE/k-new-photos-4-7-1280.webp"
+            },
+            {
+              "width": 1920,
+              "file": "photos/gallery-U4EKvE/k-new-photos-4-7-1920.webp"
+            },
+            {
+              "width": 2560,
+              "file": "photos/gallery-U4EKvE/k-new-photos-4-7-2560.webp"
+            }
+          ]
+        },
+        {
+          "alt": "Rear view of a rider leaning into a dusty turn",
+          "width": 4000,
+          "height": 6000,
+          "sources": [
+            {
+              "width": 640,
+              "file": "photos/gallery-U4EKvE/k-new-photos-4-8-640.webp"
+            },
+            {
+              "width": 1280,
+              "file": "photos/gallery-U4EKvE/k-new-photos-4-8-1280.webp"
+            },
+            {
+              "width": 1920,
+              "file": "photos/gallery-U4EKvE/k-new-photos-4-8-1920.webp"
+            },
+            {
+              "width": 2560,
+              "file": "photos/gallery-U4EKvE/k-new-photos-4-8-2560.webp"
+            }
+          ]
+        },
+        {
+          "alt": "A rider heads toward the camera along a pale dirt course",
+          "width": 4000,
+          "height": 6000,
+          "sources": [
+            {
+              "width": 640,
+              "file": "photos/gallery-U4EKvE/k-new-photos-4-9-640.webp"
+            },
+            {
+              "width": 1280,
+              "file": "photos/gallery-U4EKvE/k-new-photos-4-9-1280.webp"
+            },
+            {
+              "width": 1920,
+              "file": "photos/gallery-U4EKvE/k-new-photos-4-9-1920.webp"
+            },
+            {
+              "width": 2560,
+              "file": "photos/gallery-U4EKvE/k-new-photos-4-9-2560.webp"
+            }
+          ]
+        },
+        {
+          "alt": "A close trackside view of helmets, riders, and flying dust",
+          "width": 4672,
+          "height": 7008,
+          "sources": [
+            {
+              "width": 640,
+              "file": "photos/gallery-U4EKvE/k-new-photos-4-10-640.webp"
+            },
+            {
+              "width": 1280,
+              "file": "photos/gallery-U4EKvE/k-new-photos-4-10-1280.webp"
+            },
+            {
+              "width": 1920,
+              "file": "photos/gallery-U4EKvE/k-new-photos-4-10-1920.webp"
+            },
+            {
+              "width": 2560,
+              "file": "photos/gallery-U4EKvE/k-new-photos-4-10-2560.webp"
+            }
+          ]
+        },
+        {
+          "alt": "A dirt bike rider lifts the front wheel near the crowd",
+          "width": 4672,
+          "height": 7008,
+          "sources": [
+            {
+              "width": 640,
+              "file": "photos/gallery-U4EKvE/k-new-photos-4-11-640.webp"
+            },
+            {
+              "width": 1280,
+              "file": "photos/gallery-U4EKvE/k-new-photos-4-11-1280.webp"
+            },
+            {
+              "width": 1920,
+              "file": "photos/gallery-U4EKvE/k-new-photos-4-11-1920.webp"
+            },
+            {
+              "width": 2560,
+              "file": "photos/gallery-U4EKvE/k-new-photos-4-11-2560.webp"
+            }
+          ]
+        },
+        {
+          "alt": "Several motocross riders spread across a dusty track",
+          "width": 4672,
+          "height": 7008,
+          "sources": [
+            {
+              "width": 640,
+              "file": "photos/gallery-U4EKvE/k-new-photos-4-12-640.webp"
+            },
+            {
+              "width": 1280,
+              "file": "photos/gallery-U4EKvE/k-new-photos-4-12-1280.webp"
+            },
+            {
+              "width": 1920,
+              "file": "photos/gallery-U4EKvE/k-new-photos-4-12-1920.webp"
+            },
+            {
+              "width": 2560,
+              "file": "photos/gallery-U4EKvE/k-new-photos-4-12-2560.webp"
+            }
+          ]
+        },
+        {
+          "alt": "A motorcycle crosses a cloud of sand under a floodlight",
+          "width": 3072,
+          "height": 4608,
+          "sources": [
+            {
+              "width": 640,
+              "file": "photos/gallery-U4EKvE/k-new-photos-4-13-640.webp"
+            },
+            {
+              "width": 1280,
+              "file": "photos/gallery-U4EKvE/k-new-photos-4-13-1280.webp"
+            },
+            {
+              "width": 1920,
+              "file": "photos/gallery-U4EKvE/k-new-photos-4-13-1920.webp"
+            },
+            {
+              "width": 2560,
+              "file": "photos/gallery-U4EKvE/k-new-photos-4-13-2560.webp"
+            }
+          ]
+        },
+        {
+          "alt": "A motocross rider stands on the pegs under a warm floodlight",
+          "width": 4672,
+          "height": 7008,
+          "sources": [
+            {
+              "width": 640,
+              "file": "photos/gallery-U4EKvE/k-new-photos-4-14-640.webp"
+            },
+            {
+              "width": 1280,
+              "file": "photos/gallery-U4EKvE/k-new-photos-4-14-1280.webp"
+            },
+            {
+              "width": 1920,
+              "file": "photos/gallery-U4EKvE/k-new-photos-4-14-1920.webp"
+            },
+            {
+              "width": 2560,
+              "file": "photos/gallery-U4EKvE/k-new-photos-4-14-2560.webp"
+            }
+          ]
+        },
+        {
+          "alt": "A black-and-white panning photograph of a rider in motion",
+          "width": 4672,
+          "height": 7008,
+          "sources": [
+            {
+              "width": 640,
+              "file": "photos/gallery-U4EKvE/k-new-photos-4-15-640.webp"
+            },
+            {
+              "width": 1280,
+              "file": "photos/gallery-U4EKvE/k-new-photos-4-15-1280.webp"
+            },
+            {
+              "width": 1920,
+              "file": "photos/gallery-U4EKvE/k-new-photos-4-15-1920.webp"
+            },
+            {
+              "width": 2560,
+              "file": "photos/gallery-U4EKvE/k-new-photos-4-15-2560.webp"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "k-new-photos-5",
+      "title": "In the Open",
+      "category": "Nature Photography",
+      "section": "Sports & Outdoors",
+      "cover": {
+        "alt": "Tree branches frame distant mountains and mist under a dark teal sky",
+        "width": 4480,
+        "height": 6720,
+        "sources": [
+          {
+            "width": 640,
+            "file": "photos/gallery-U4EKvE/k-new-photos-5-2-640.webp"
+          },
+          {
+            "width": 1280,
+            "file": "photos/gallery-U4EKvE/k-new-photos-5-2-1280.webp"
+          },
+          {
+            "width": 1920,
+            "file": "photos/gallery-U4EKvE/k-new-photos-5-2-1920.webp"
+          },
+          {
+            "width": 2560,
+            "file": "photos/gallery-U4EKvE/k-new-photos-5-2-2560.webp"
+          }
+        ]
+      },
+      "photos": [
+        {
+          "alt": "A mountain ridge catches the last orange light under dark clouds",
+          "width": 4672,
+          "height": 7008,
+          "sources": [
+            {
+              "width": 640,
+              "file": "photos/gallery-U4EKvE/k-new-photos-5-1-640.webp"
+            },
+            {
+              "width": 1280,
+              "file": "photos/gallery-U4EKvE/k-new-photos-5-1-1280.webp"
+            },
+            {
+              "width": 1920,
+              "file": "photos/gallery-U4EKvE/k-new-photos-5-1-1920.webp"
+            },
+            {
+              "width": 2560,
+              "file": "photos/gallery-U4EKvE/k-new-photos-5-1-2560.webp"
+            }
+          ]
+        },
+        {
+          "alt": "Tree branches frame distant mountains and mist under a dark teal sky",
+          "width": 4480,
+          "height": 6720,
+          "sources": [
+            {
+              "width": 640,
+              "file": "photos/gallery-U4EKvE/k-new-photos-5-2-640.webp"
+            },
+            {
+              "width": 1280,
+              "file": "photos/gallery-U4EKvE/k-new-photos-5-2-1280.webp"
+            },
+            {
+              "width": 1920,
+              "file": "photos/gallery-U4EKvE/k-new-photos-5-2-1920.webp"
+            },
+            {
+              "width": 2560,
+              "file": "photos/gallery-U4EKvE/k-new-photos-5-2-2560.webp"
+            }
+          ]
+        },
+        {
+          "alt": "A diptych of rippling water and a mountain ridge in orange light",
+          "width": 4096,
+          "height": 2731,
+          "sources": [
+            {
+              "width": 640,
+              "file": "photos/gallery-U4EKvE/k-new-photos-5-3-640.webp"
+            },
+            {
+              "width": 1280,
+              "file": "photos/gallery-U4EKvE/k-new-photos-5-3-1280.webp"
+            },
+            {
+              "width": 1920,
+              "file": "photos/gallery-U4EKvE/k-new-photos-5-3-1920.webp"
+            },
+            {
+              "width": 2560,
+              "file": "photos/gallery-U4EKvE/k-new-photos-5-3-2560.webp"
+            }
+          ]
+        },
+        {
+          "alt": "Yellow flowers photographed with soft motion blur",
+          "width": 4672,
+          "height": 7008,
+          "sources": [
+            {
+              "width": 640,
+              "file": "photos/gallery-U4EKvE/k-new-photos-5-4-640.webp"
+            },
+            {
+              "width": 1280,
+              "file": "photos/gallery-U4EKvE/k-new-photos-5-4-1280.webp"
+            },
+            {
+              "width": 1920,
+              "file": "photos/gallery-U4EKvE/k-new-photos-5-4-1920.webp"
+            },
+            {
+              "width": 2560,
+              "file": "photos/gallery-U4EKvE/k-new-photos-5-4-2560.webp"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "k-new-photos-6",
+      "title": "Concert Lights",
+      "category": "Event Photography",
+      "section": "Documentary",
+      "cover": {
+        "alt": "A concert crowd in silhouette beneath red and orange stage lights",
+        "width": 4672,
+        "height": 7008,
+        "sources": [
+          {
+            "width": 640,
+            "file": "photos/gallery-U4EKvE/k-new-photos-6-1-640.webp"
+          },
+          {
+            "width": 1280,
+            "file": "photos/gallery-U4EKvE/k-new-photos-6-1-1280.webp"
+          },
+          {
+            "width": 1920,
+            "file": "photos/gallery-U4EKvE/k-new-photos-6-1-1920.webp"
+          },
+          {
+            "width": 2560,
+            "file": "photos/gallery-U4EKvE/k-new-photos-6-1-2560.webp"
+          }
+        ]
+      },
+      "photos": [
+        {
+          "alt": "A concert crowd in silhouette beneath red and orange stage lights",
+          "width": 4672,
+          "height": 7008,
+          "sources": [
+            {
+              "width": 640,
+              "file": "photos/gallery-U4EKvE/k-new-photos-6-1-640.webp"
+            },
+            {
+              "width": 1280,
+              "file": "photos/gallery-U4EKvE/k-new-photos-6-1-1280.webp"
+            },
+            {
+              "width": 1920,
+              "file": "photos/gallery-U4EKvE/k-new-photos-6-1-1920.webp"
+            },
+            {
+              "width": 2560,
+              "file": "photos/gallery-U4EKvE/k-new-photos-6-1-2560.webp"
+            }
+          ]
+        },
+        {
+          "alt": "Blue spotlights cut across a dark concert stage and crowd",
+          "width": 3072,
+          "height": 4608,
+          "sources": [
+            {
+              "width": 640,
+              "file": "photos/gallery-U4EKvE/k-new-photos-6-2-640.webp"
+            },
+            {
+              "width": 1280,
+              "file": "photos/gallery-U4EKvE/k-new-photos-6-2-1280.webp"
+            },
+            {
+              "width": 1920,
+              "file": "photos/gallery-U4EKvE/k-new-photos-6-2-1920.webp"
+            },
+            {
+              "width": 2560,
+              "file": "photos/gallery-U4EKvE/k-new-photos-6-2-2560.webp"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "k-new-photos-7",
+      "title": "Street & Light",
+      "category": "Street Photography",
+      "section": "Street & Architecture",
+      "cover": {
+        "alt": "Vehicle light trails cross in front of a red-lit clock tower at night",
+        "width": 4672,
+        "height": 7008,
+        "sources": [
+          {
+            "width": 640,
+            "file": "photos/gallery-U4EKvE/k-new-photos-7-1-640.webp"
+          },
+          {
+            "width": 1280,
+            "file": "photos/gallery-U4EKvE/k-new-photos-7-1-1280.webp"
+          },
+          {
+            "width": 1920,
+            "file": "photos/gallery-U4EKvE/k-new-photos-7-1-1920.webp"
+          },
+          {
+            "width": 2560,
+            "file": "photos/gallery-U4EKvE/k-new-photos-7-1-2560.webp"
+          }
+        ]
+      },
+      "photos": [
+        {
+          "alt": "Vehicle light trails cross in front of a red-lit clock tower at night",
+          "width": 4672,
+          "height": 7008,
+          "sources": [
+            {
+              "width": 640,
+              "file": "photos/gallery-U4EKvE/k-new-photos-7-1-640.webp"
+            },
+            {
+              "width": 1280,
+              "file": "photos/gallery-U4EKvE/k-new-photos-7-1-1280.webp"
+            },
+            {
+              "width": 1920,
+              "file": "photos/gallery-U4EKvE/k-new-photos-7-1-1920.webp"
+            },
+            {
+              "width": 2560,
+              "file": "photos/gallery-U4EKvE/k-new-photos-7-1-2560.webp"
+            }
+          ]
+        },
+        {
+          "alt": "People wait beside a city crossing beneath a red traffic light",
+          "width": 4672,
+          "height": 7008,
+          "sources": [
+            {
+              "width": 640,
+              "file": "photos/gallery-U4EKvE/k-new-photos-7-2-640.webp"
+            },
+            {
+              "width": 1280,
+              "file": "photos/gallery-U4EKvE/k-new-photos-7-2-1280.webp"
+            },
+            {
+              "width": 1920,
+              "file": "photos/gallery-U4EKvE/k-new-photos-7-2-1920.webp"
+            },
+            {
+              "width": 2560,
+              "file": "photos/gallery-U4EKvE/k-new-photos-7-2-2560.webp"
+            }
+          ]
+        },
+        {
+          "alt": "A red facade with arched windows seen through greenery",
+          "width": 4672,
+          "height": 7008,
+          "sources": [
+            {
+              "width": 640,
+              "file": "photos/gallery-U4EKvE/k-new-photos-7-3-640.webp"
+            },
+            {
+              "width": 1280,
+              "file": "photos/gallery-U4EKvE/k-new-photos-7-3-1280.webp"
+            },
+            {
+              "width": 1920,
+              "file": "photos/gallery-U4EKvE/k-new-photos-7-3-1920.webp"
+            },
+            {
+              "width": 2560,
+              "file": "photos/gallery-U4EKvE/k-new-photos-7-3-2560.webp"
+            }
+          ]
+        },
+        {
+          "alt": "A narrow street lined with balconies, signs, and scooters",
+          "width": 4672,
+          "height": 7008,
+          "sources": [
+            {
+              "width": 640,
+              "file": "photos/gallery-U4EKvE/k-new-photos-7-4-640.webp"
+            },
+            {
+              "width": 1280,
+              "file": "photos/gallery-U4EKvE/k-new-photos-7-4-1280.webp"
+            },
+            {
+              "width": 1920,
+              "file": "photos/gallery-U4EKvE/k-new-photos-7-4-1920.webp"
+            },
+            {
+              "width": 2560,
+              "file": "photos/gallery-U4EKvE/k-new-photos-7-4-2560.webp"
+            }
+          ]
+        },
+        {
+          "alt": "Colorful old facades and balconies from a narrow street",
+          "width": 4672,
+          "height": 7008,
+          "sources": [
+            {
+              "width": 640,
+              "file": "photos/gallery-U4EKvE/k-new-photos-7-5-640.webp"
+            },
+            {
+              "width": 1280,
+              "file": "photos/gallery-U4EKvE/k-new-photos-7-5-1280.webp"
+            },
+            {
+              "width": 1920,
+              "file": "photos/gallery-U4EKvE/k-new-photos-7-5-1920.webp"
+            },
+            {
+              "width": 2560,
+              "file": "photos/gallery-U4EKvE/k-new-photos-7-5-2560.webp"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "k-new-photos-8",
+      "title": "Night Ride",
+      "category": "Creative Photography",
+      "cover": {
+        "alt": "A helmeted rider framed by an orange arc and blue street lighting",
+        "width": 5999,
+        "height": 4000,
+        "sources": [
+          {
+            "width": 640,
+            "file": "photos/gallery-U4EKvE/k-new-photos-8-1-640.webp"
+          },
+          {
+            "width": 1280,
+            "file": "photos/gallery-U4EKvE/k-new-photos-8-1-1280.webp"
+          },
+          {
+            "width": 1920,
+            "file": "photos/gallery-U4EKvE/k-new-photos-8-1-1920.webp"
+          },
+          {
+            "width": 2560,
+            "file": "photos/gallery-U4EKvE/k-new-photos-8-1-2560.webp"
+          }
+        ]
+      },
+      "photos": [
+        {
+          "alt": "A helmeted rider framed by an orange arc and blue street lighting",
+          "width": 5999,
+          "height": 4000,
+          "sources": [
+            {
+              "width": 640,
+              "file": "photos/gallery-U4EKvE/k-new-photos-8-1-640.webp"
+            },
+            {
+              "width": 1280,
+              "file": "photos/gallery-U4EKvE/k-new-photos-8-1-1280.webp"
+            },
+            {
+              "width": 1920,
+              "file": "photos/gallery-U4EKvE/k-new-photos-8-1-1920.webp"
+            },
+            {
+              "width": 2560,
+              "file": "photos/gallery-U4EKvE/k-new-photos-8-1-2560.webp"
+            }
+          ]
+        },
+        {
+          "alt": "A night rider stands amid orange light trails on wet pavement",
+          "width": 4000,
+          "height": 6000,
+          "sources": [
+            {
+              "width": 640,
+              "file": "photos/gallery-U4EKvE/k-new-photos-8-2-640.webp"
+            },
+            {
+              "width": 1280,
+              "file": "photos/gallery-U4EKvE/k-new-photos-8-2-1280.webp"
+            },
+            {
+              "width": 1920,
+              "file": "photos/gallery-U4EKvE/k-new-photos-8-2-1920.webp"
+            },
+            {
+              "width": 2560,
+              "file": "photos/gallery-U4EKvE/k-new-photos-8-2-2560.webp"
+            }
+          ]
+        },
+        {
+          "alt": "Blue light outlines a rider on a dark wet road",
+          "width": 4000,
+          "height": 6000,
+          "sources": [
+            {
+              "width": 640,
+              "file": "photos/gallery-U4EKvE/k-new-photos-8-3-640.webp"
+            },
+            {
+              "width": 1280,
+              "file": "photos/gallery-U4EKvE/k-new-photos-8-3-1280.webp"
+            },
+            {
+              "width": 1920,
+              "file": "photos/gallery-U4EKvE/k-new-photos-8-3-1920.webp"
+            },
+            {
+              "width": 2560,
+              "file": "photos/gallery-U4EKvE/k-new-photos-8-3-2560.webp"
+            }
+          ]
+        },
+        {
+          "alt": "Red and blue lights surround a motorcyclist at night",
+          "width": 4672,
+          "height": 7008,
+          "sources": [
+            {
+              "width": 640,
+              "file": "photos/gallery-U4EKvE/k-new-photos-8-4-640.webp"
+            },
+            {
+              "width": 1280,
+              "file": "photos/gallery-U4EKvE/k-new-photos-8-4-1280.webp"
+            },
+            {
+              "width": 1920,
+              "file": "photos/gallery-U4EKvE/k-new-photos-8-4-1920.webp"
+            },
+            {
+              "width": 2560,
+              "file": "photos/gallery-U4EKvE/k-new-photos-8-4-2560.webp"
+            }
+          ]
+        },
+        {
+          "alt": "Headlights glow through a dark, hazy motorcycle scene",
+          "width": 4672,
+          "height": 7008,
+          "sources": [
+            {
+              "width": 640,
+              "file": "photos/gallery-U4EKvE/k-new-photos-8-5-640.webp"
+            },
+            {
+              "width": 1280,
+              "file": "photos/gallery-U4EKvE/k-new-photos-8-5-1280.webp"
+            },
+            {
+              "width": 1920,
+              "file": "photos/gallery-U4EKvE/k-new-photos-8-5-1920.webp"
+            },
+            {
+              "width": 2560,
+              "file": "photos/gallery-U4EKvE/k-new-photos-8-5-2560.webp"
+            }
+          ]
+        },
+        {
+          "alt": "Black-and-white double exposure of a helmeted rider",
+          "width": 4480,
+          "height": 6720,
+          "sources": [
+            {
+              "width": 640,
+              "file": "photos/gallery-U4EKvE/k-new-photos-8-6-640.webp"
+            },
+            {
+              "width": 1280,
+              "file": "photos/gallery-U4EKvE/k-new-photos-8-6-1280.webp"
+            },
+            {
+              "width": 1920,
+              "file": "photos/gallery-U4EKvE/k-new-photos-8-6-1920.webp"
+            },
+            {
+              "width": 2560,
+              "file": "photos/gallery-U4EKvE/k-new-photos-8-6-2560.webp"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

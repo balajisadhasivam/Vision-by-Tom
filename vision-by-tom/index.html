@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#ffffff" />
+    <script>
+      try {
+        if (localStorage.getItem('vision-by-tom-theme') === 'dark') {
+          document.documentElement.dataset.theme = 'dark'
+          document.querySelector('meta[name="theme-color"]').content = '#151513'
+        }
+      } catch {}
+    </script>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' fill='white'/%3E%3Ctext x='24' y='37' text-anchor='middle' font-family='Georgia,serif' font-size='39' fill='%23171717'%3EV%3C/text%3E%3C/svg%3E" />
+    <meta name="description" content="Explore automotive, editorial, sports, product and documentary photography by Bengaluru-based photographer Kali Raj, working as Vision by Tom." />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Vision by Tom | Photography by Kali Raj" />
+    <meta property="og:description" content="Photography by Kali Raj, from motorcycles and outdoor sport to city streets, interiors and documentary stories." />
+    <title>Vision by Tom | Photography by Kali Raj</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
